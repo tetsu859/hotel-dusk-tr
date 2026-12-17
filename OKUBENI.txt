@@ -92,7 +92,9 @@ Ortam      Durum
 melonDS    denendi
 DeSmuME    denenmedi
 Flaş kart  denendi, DSi'de bir kez
-DSi        denendi, bir kez (flaş kartla)
+DSi        denendi, bir kez (flaş kartla); ayrıca gerçek DSi,
+           TWiLight Menu++ ile SD karttan: denendi, çalışıyor
+           (kısa süre, 15-20 dk; sorun görülmedi)
 3DS        denenmedi
 
 Tablo sitedeki Ayrıntılar penceresiyle aynıdır. "denenmedi" çalışmaz
@@ -121,8 +123,10 @@ anahtarı), soru ekranı, yürüme haritası, not defteri, kaydetme ve
 yükleme.
 
 Gerçek bir DSi'de (flaş kart) de denendi; orada görülen iki hata
-(siyah harita ve bavulda donma) düzeltildi. Metnin tamamı
-çevirmenlerden ayrı bir okumadan geçti.
+(siyah harita ve bavulda donma) düzeltildi. Gerçek DSi, TWiLight
+Menu++ ile SD karttan da denendi: çalışıyor (kısa süre, 15-20 dk;
+sorun görülmedi). Metnin tamamı çevirmenlerden ayrı bir okumadan
+geçti.
 
 Oyun içinde henüz görülmeyenler: sonraki bölümler baştan sona
 oynanmadı. 3DS'te denenmedi. Bu bölümlerden gelen bildirimler

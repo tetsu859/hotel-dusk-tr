@@ -68,7 +68,7 @@ xdelta3 -d -s "Hotel Dusk - Room 215 (USA).nds" "Hotel Dusk TR v1.0.xdelta" "Hot
 | melonDS | denendi |
 | DeSmuME | denenmedi |
 | Flaş kart | denendi, DSi'de bir kez |
-| DSi | denendi, bir kez (flaş kartla) |
+| DSi | denendi, bir kez (flaş kartla); ayrıca gerçek DSi, TWiLight Menu++ ile SD karttan: denendi, çalışıyor (kısa süre, 15-20 dk; sorun görülmedi) |
 | 3DS | denenmedi |
 
 Tablo sitedeki Ayrıntılar penceresiyle aynıdır. "denenmedi" çalışmaz demek değil, bizim denemediğimiz demektir; denediyseniz [Issues](../../issues) bölümünden bildirin.
@@ -83,7 +83,7 @@ Tablo sitedeki Ayrıntılar penceresiyle aynıdır. "denenmedi" çalışmaz deme
 
 melonDS ile test edildi: el seçimi, başlık, açılış, birinci bölümün başı (lobi, Rosa, zil, Dunning, süit seçimi, kayıt kartı, oda anahtarı), soru ekranı, yürüme haritası, not defteri, kaydetme ve yükleme.
 
-Gerçek bir DSi'de (flaş kart) de denendi; orada görülen iki hata (siyah harita ve bavulda donma) düzeltildi. Metnin tamamı çevirmenlerden ayrı bir okumadan geçti.
+Gerçek bir DSi'de (flaş kart) de denendi; orada görülen iki hata (siyah harita ve bavulda donma) düzeltildi. Gerçek DSi, TWiLight Menu++ ile SD karttan da denendi: çalışıyor (kısa süre, 15-20 dk; sorun görülmedi). Metnin tamamı çevirmenlerden ayrı bir okumadan geçti.
 
 Oyun içinde henüz görülmeyenler: sonraki bölümler baştan sona oynanmadı. 3DS'te denenmedi. Bu bölümlerden gelen bildirimler özellikle değerli.
 
